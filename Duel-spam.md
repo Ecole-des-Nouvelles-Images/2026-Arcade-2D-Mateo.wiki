@@ -1,0 +1,3 @@
+Un duel spam prend place lorsque les 2 joueurs font une égalité après un enchaînement de QTE. Les 2 joueurs effectuent une longue attaque chargée, et quand leur lames s'entrechoquent, chacun tentent de repousser son adversaire avec encore plus d'entrain que précédemment. La caméra zoom fortement sur leur visage, et de nombreux VFX et particules apparaissent pour rendre la scène encore plus épique. 
+
+Le duel spam consiste à "spammer" une touche/bouton affiché le plus vite possible. Si le joueur de gauche est en train de mieux performer que son adversaire, il va petit à petit prendre de l'espace et "écraser" son adversaire du côté droit (et vice versa pour le joueur adverse). Quiconque remporte un duel inflige de très lourds dégâts à l'autre joueur.
