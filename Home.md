@@ -1,4 +1,4 @@
-### Bienvenue sur le GDD de notre jeu en cours de développement, Samurivals ! Voici les catégories principales pour commencer à le découvrir en profondeur.<br><br>
+![alt](url)### Bienvenue sur le GDD de notre jeu en cours de développement, Samurivals ! Voici les catégories principales pour commencer à le découvrir en profondeur.<br><br>
 
 ## [Concept](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Concept) 
 * ### [Intentions](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Intentions)
