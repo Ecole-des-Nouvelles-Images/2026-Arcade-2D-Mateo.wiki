@@ -6,7 +6,7 @@
 ## [Gameplay](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Gameplay)
 * ### [Objectif](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Objectif)
 * ### [3C](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/3C)
-* ### [Game loop](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Boucle-De-Jeu)
+* ### [Game loop](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Game-loop)
   *  [Ecran de sélection](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Ecran-de-selection)
   *  [Enchaînement de QTE](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Enchainement-de-QTE)
   *  [Dégâts et mort](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Degats-et-mort)
