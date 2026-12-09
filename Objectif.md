@@ -1,1 +1,1 @@
-WIP
+L'objectif d'un joueur est de remporter des séquences de QTE pour infliger des dégâts à son adversaire, au point de le tuer après un certain nombre de victoires. Il doit donc évidemment éviter de perdre trop de séquences de QTE, ce qui serait une défaite pour lui.
