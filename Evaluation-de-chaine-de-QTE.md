@@ -1,1 +1,3 @@
-WIP
+Lors d'un combat, plusieurs QTE s'enchaînent rapidement, ce qui force les joueurs à réagir en conséquence. Le nombre de QTE à effectuer augmente au cours de la partie, en fonction du temps écoulé ainsi que des points de vie de chacun. Le "endgame" fait apparaître plus de QTE à intervalle plus courtes qu'en "early game".
+
+Pour calculer qui remporte un enchaînement de QTE, la somme des scores des QTE individuels est calculée pour chaque joueur. Celui qui possède le plus grand score total remporte la chaîne, et inflige donc un coup à son adversaire.
