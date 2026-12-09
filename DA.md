@@ -1,1 +1,1 @@
-WIP
+En ce qui concerne la DA de notre jeu, toute l'essence du jeu se repose principalement sur le style des peintures _sumi-e_ ce qui donne un rendu mature, clair, et lisible. Les personnages quant a eux son en ombre chinoise comme dans le jeu shadow fight ce qui selon nous rend les animations des personnages dynamiques sans forcement devoir se focus sur les details de leur charadesign.
