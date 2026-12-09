@@ -8,3 +8,5 @@ La cible est composée de 5 couches, qui donnent chacune un score différent, et
 | Super | 3 | 10 |
 | Excellent | 5 | 4 |
 | Parfait | 10 | 1 |
+
+Si l'anneau se resserre entièrement (la performance "Parfait" n'est pas effectué), alors le QTE est un échec, et ne donne aucun point.
