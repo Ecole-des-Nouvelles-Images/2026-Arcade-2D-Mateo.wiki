@@ -1,0 +1,1 @@
+Ici sont documentés les pages en lien avec le concept du jeu, et l'expérience que les développeurs souhaitent faire ressentir au joueur.
