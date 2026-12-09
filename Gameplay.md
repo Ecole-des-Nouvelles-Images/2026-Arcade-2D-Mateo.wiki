@@ -1,1 +1,1 @@
-WIP
+Cette page contient les informations à propos du gameplay de Samurivals, de la boucle de gameplay jusqu'aux systèmes plus précis.
