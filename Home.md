@@ -1,9 +1,9 @@
 ### Bienvenue sur le GDD de notre jeu en cours de développement, Samurivals ! Voici les catégories principales pour commencer à le découvrir en profondeur.<br><br>
 
-## [Concept](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Concept) 
-* ### [Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Intentions)
-* ### [Univers](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Univers) 
-* ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA) <br><br>
+## [Concept](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Concept) 
+* ### [Intentions](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Intentions)
+* ### [Univers](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/Univers) 
+* ### [Direction Artistique](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Mateo/wiki/DA) <br><br>
 ## [Gameplay](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Gameplay)
 * ### [Objectif](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Objectif)
 * ### [3C](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/3C)
